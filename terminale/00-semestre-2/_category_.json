@@ -1,0 +1,9 @@
+{
+  "label": "Semestre 2 — L'Humanité en question",
+  "position": 4.5,
+  "link": {
+    "type": "doc",
+    "id": "index"
+  },
+  "className": "chapitre"
+}
